@@ -1,0 +1,106 @@
+% !TeX root = ../main.tex
+\section{Формирование квадратурных составляющих и демодуляция одиночного АМ-сигнала}
+
+Входной сигнал представляет собой амплитудно-модулированное колебание с несущей частотой 640 МГц. На спектре входного сигнала (рис. \ref{fig:task1_in}) отчетливо видны сама несущая и боковые полосы, отстоящие от нее на частоту модуляции.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Task1_SingleAM_in.png}
+    \caption{Временная реализация входного АМ-сигнала}
+    \label{fig:task1_in}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Task1_SingleAM_in_SM.png}
+    \caption{Спектр входного АМ-сигнала}
+    \label{fig:task1_in_SM}
+\end{figure}
+
+\subsection{Моделирование при полной синхронизации}
+
+При полной синхронизации опорного генератора по частоте и фазе с несущей входного сигнала фазовый сдвиг равен нулю. Как видно из временной реализации и спектра синфазной составляющей (рис. \ref{fig:task1_sync_cos} и \ref{fig:task1_sync_cos_SM}), вся полезная энергия сигнала сосредоточена в этом канале. 
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Task1_SingleAM_Sync_cos.png}
+    \caption{Временная реализация синфазной составляющей при полной синхронизации}
+    \label{fig:task1_sync_cos}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Task1_SingleAM_Sync_cos_SM.png}
+    \caption{Спектр синфазной составляющей при полной синхронизации}
+    \label{fig:task1_sync_cos_SM}
+\end{figure}
+
+В то же время, квадратурная составляющая практически равна нулю (рис. \ref{fig:task1_sync_sin}). На временном графике видны лишь незначительные колебания амплитудой до 40 мВ, которые являются паразитными помехами и небалансом смесителя. Спектр подтверждает отсутствие полезных низкочастотных составляющих. Это объясняется ортогональностью опорного синусного колебания и несущей косинусной.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Task1_SingleAM_Sync_sin.png}
+    \caption{Временная реализация квадратурной составляющей при полной синхронизации}
+    \label{fig:task1_sync_sin}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Task1_SingleAM_Sync_sin_SM.png}
+    \caption{Спектр квадратурной составляющей при полной синхронизации}
+    \label{fig:task1_sync_sin_SM}
+\end{figure}
+
+
+\subsection{Моделирование при наличии сдвига фаз на \(\pi/4\)}
+
+При внесении фазового сдвига в 45 градусов между несущей и опорными колебаниями энергия сигнала перераспределяется между каналами. Теперь полезная огибающая присутствует как в синфазном, так и в квадратурном каналах (рис. \ref{fig:task1_shift_cos} и \ref{fig:task1_shift_sin}). Однако амплитуда огибающих уменьшилась, так как умножается на \(\cos(45^\circ)\) и \(\sin(45^\circ)\) соответственно.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Task1_SingleAM_Shift_cos.png}
+    \caption{Временная реализация синфазной составляющей при сдвиге фаз}
+    \label{fig:task1_shift_cos}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Task1_SingleAM_Shift_cos_SM.png}
+    \caption{Спектр синфазной составляющей при сдвиге фаз}
+    \label{fig:task1_shift_cos_SM}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Task1_SingleAM_Shift_sin.png}
+    \caption{Временная реализация квадратурной составляющей при сдвиге фаз}
+    \label{fig:task1_shift_sin}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.8\textwidth]{Task1_SingleAM_Shift_sin_SM.png}
+    \caption{Спектр квадратурной составляющей при сдвиге фаз}
+    \label{fig:task1_shift_sin_SM}
+\end{figure}
+
+\subsection{Цифровая демодуляция в Python}
+
+Полученные отсчеты синфазной и квадратурной составляющих были переданы в математический пакет для вычисления огибающей по формуле \(U(t) = \sqrt{I^2(t) + Q^2(t)}\). 
+
+На рисунках \ref{fig:task2_python_sync} и \ref{fig:task2_python_shift} представлено сравнение восстановленной огибающей с идеальным модулирующим сигналом для случаев полной синхронизации и сдвига фаз соответственно.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Task2_SingleAM_Sync.png}
+    \caption{Сравнение демодулированного сигнала с идеальным (полная синхронизация)}
+    \label{fig:task2_python_sync}
+\end{figure}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.85\textwidth]{Task2_SingleAM_Shift.png}
+    \caption{Сравнение демодулированного сигнала с идеальным (сдвиг фаз 45\(^\circ\))}
+    \label{fig:task2_python_shift}
+\end{figure}
+
