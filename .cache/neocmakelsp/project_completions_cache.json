@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-10T16:05:18.339910+03:00",
+  "data": {
+    "/Users/ivanmart/Documents/MPEI/УПОС/РГР2_Иван/code/CMakeLists.txt": [
+      {
+        "label": "CMAKE_CXX_STANDARD",
+        "kind": 12,
+        "detail": "Value",
+        "documentation": "defined variable\nfrom: /Users/ivanmart/Documents/MPEI/УПОС/РГР2_Иван/code/CMakeLists.txt"
+      },
+      {
+        "label": "CMAKE_CXX_STANDARD_REQUIRED",
+        "kind": 12,
+        "detail": "Value",
+        "documentation": "defined variable\nfrom: /Users/ivanmart/Documents/MPEI/УПОС/РГР2_Иван/code/CMakeLists.txt"
+      },
+      {
+        "label": "CMAKE_CXX_EXTENSIONS",
+        "kind": 12,
+        "detail": "Value",
+        "documentation": "defined variable\nfrom: /Users/ivanmart/Documents/MPEI/УПОС/РГР2_Иван/code/CMakeLists.txt"
+      },
+      {
+        "label": "CMAKE_EXPORT_COMPILE_COMMANDS",
+        "kind": 12,
+        "detail": "Value",
+        "documentation": "defined variable\nfrom: /Users/ivanmart/Documents/MPEI/УПОС/РГР2_Иван/code/CMakeLists.txt"
+      },
+      {
+        "label": "Eigen3_LIBRARIES",
+        "kind": 6,
+        "detail": "Variable",
+        "documentation": "package: Eigen3"
+      },
+      {
+        "label": "Eigen3_INCLUDE_DIRS",
+        "kind": 6,
+        "detail": "Variable",
+        "documentation": "package: Eigen3"
+      }
+    ]
+  }
+}

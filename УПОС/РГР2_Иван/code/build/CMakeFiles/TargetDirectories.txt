@@ -1,0 +1,4 @@
+/Users/ivanmart/Documents/MPEI/УПОС/РГР2_Иван/code/build/CMakeFiles/main.dir
+/Users/ivanmart/Documents/MPEI/УПОС/РГР2_Иван/code/build/CMakeFiles/run.dir
+/Users/ivanmart/Documents/MPEI/УПОС/РГР2_Иван/code/build/CMakeFiles/edit_cache.dir
+/Users/ivanmart/Documents/MPEI/УПОС/РГР2_Иван/code/build/CMakeFiles/rebuild_cache.dir

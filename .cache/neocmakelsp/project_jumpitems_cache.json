@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-10T16:05:18.340026+03:00",
+  "data": {
+    "CMAKE_CXX_EXTENSIONS": {
+      "location": {
+        "uri": "file:///Users/ivanmart/Documents/MPEI/%D0%A3%D0%9F%D0%9E%D0%A1/%D0%A0%D0%93%D0%A02_%D0%98%D0%B2%D0%B0%D0%BD/code/CMakeLists.txt",
+        "range": {
+          "start": {
+            "line": 5,
+            "character": 4
+          },
+          "end": {
+            "line": 5,
+            "character": 24
+          }
+        }
+      },
+      "document_info": "defined variable\nfrom: /Users/ivanmart/Documents/MPEI/УПОС/РГР2_Иван/code/CMakeLists.txt",
+      "is_function": false
+    },
+    "CMAKE_CXX_STANDARD": {
+      "location": {
+        "uri": "file:///Users/ivanmart/Documents/MPEI/%D0%A3%D0%9F%D0%9E%D0%A1/%D0%A0%D0%93%D0%A02_%D0%98%D0%B2%D0%B0%D0%BD/code/CMakeLists.txt",
+        "range": {
+          "start": {
+            "line": 3,
+            "character": 4
+          },
+          "end": {
+            "line": 3,
+            "character": 22
+          }
+        }
+      },
+      "document_info": "defined variable\nfrom: /Users/ivanmart/Documents/MPEI/УПОС/РГР2_Иван/code/CMakeLists.txt",
+      "is_function": false
+    },
+    "CMAKE_EXPORT_COMPILE_COMMANDS": {
+      "location": {
+        "uri": "file:///Users/ivanmart/Documents/MPEI/%D0%A3%D0%9F%D0%9E%D0%A1/%D0%A0%D0%93%D0%A02_%D0%98%D0%B2%D0%B0%D0%BD/code/CMakeLists.txt",
+        "range": {
+          "start": {
+            "line": 6,
+            "character": 4
+          },
+          "end": {
+            "line": 6,
+            "character": 33
+          }
+        }
+      },
+      "document_info": "defined variable\nfrom: /Users/ivanmart/Documents/MPEI/УПОС/РГР2_Иван/code/CMakeLists.txt",
+      "is_function": false
+    },
+    "CMAKE_CXX_STANDARD_REQUIRED": {
+      "location": {
+        "uri": "file:///Users/ivanmart/Documents/MPEI/%D0%A3%D0%9F%D0%9E%D0%A1/%D0%A0%D0%93%D0%A02_%D0%98%D0%B2%D0%B0%D0%BD/code/CMakeLists.txt",
+        "range": {
+          "start": {
+            "line": 4,
+            "character": 4
+          },
+          "end": {
+            "line": 4,
+            "character": 31
+          }
+        }
+      },
+      "document_info": "defined variable\nfrom: /Users/ivanmart/Documents/MPEI/УПОС/РГР2_Иван/code/CMakeLists.txt",
+      "is_function": false
+    }
+  }
+}
